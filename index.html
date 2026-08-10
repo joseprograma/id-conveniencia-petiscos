@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="ID Conveniência - Petiscos, porções, bebidas e sucos naturais. Faça seu pedido pelo WhatsApp."
+  >
+
+  <title>ID Conveniência | Petiscos & Conveniência</title>
+
+  <link rel="icon" type="image/png" href="assets/logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- TOPO -->
+  <div class="topbar">
+    <p>
+      <i class="fa-solid fa-location-dot"></i>
+      ID Conveniência • Petiscos • Bebidas • Sucos Naturais
+    </p>
+  </div>
+
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <a href="#inicio" class="brand">
+
+      <img
+        src="assets/logo.png"
+        alt="Logo ID Conveniência"
+      >
+
+      <div>
+        <strong>ID</strong>
+        <span>CONVENIÊNCIA</span>
+      </div>
+
+    </a>
+
+
+    <nav class="nav">
+
+      <a href="#inicio">Início</a>
+
+      <a href="#cardapio">Cardápio</a>
+
+      <a href="#petiscos">Petiscos</a>
+
+      <a href="#contato">Contato</a>
+
+    </nav>
+
+
+    <div class="header-actions">
+
+      <a
+        href="https://wa.me/559898970081874?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido%20na%20ID%20Conveniência."
+        target="_blank"
+        class="header-whatsapp"
+      >
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+        Pedir agora
+
+      </a>
+
+
+      <button
+        id="openCartBtn"
+        class="cart-button"
+        type="button"
+      >
+
+        <i class="fa-solid fa-cart-shopping"></i>
+
+        <span id="cartCount">0</span>
+
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+
+      <div class="hero-copy">
+
+        <span class="eyebrow">
+
+          <i class="fa-solid fa-utensils"></i>
+
+          ID Conveniência
+
+        </span>
+
+
+        <h1>
+          Petiscos deliciosos para deixar seu momento ainda melhor.
+        </h1>
+
+
+        <p class="hero-text">
+
+          Porções caprichadas, petiscos, bebidas e sucos naturais.
+          Escolha seus favoritos e faça seu pedido pelo WhatsApp.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+          <a
+            href="#cardapio"
+            class="btn btn-primary"
+          >
+
+            <i class="fa-solid fa-book-open"></i>
+
+            Ver cardápio
+
+          </a>
+
+
+          <a
+            href="https://wa.me/559898970081874?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido%20na%20ID%20Conveniência."
+            target="_blank"
+            class="btn btn-whatsapp"
+          >
+
+            <i class="fa-brands fa-whatsapp"></i>
+
+            Pedir pelo WhatsApp
+
+          </a>
+
+        </div>
+
+
+        <div class="hero-info">
+
+          <span>
+
+            <i class="fa-solid fa-burger"></i>
+
+            Petiscos e porções
+
+          </span>
+
+
+          <span>
+
+            <i class="fa-solid fa-glass-water"></i>
+
+            Sucos naturais
+
+          </span>
+
+
+          <span>
+
+            <i class="fa-solid fa-bottle-water"></i>
+
+            Bebidas geladas
+
+          </span>
+
+        </div>
+
+
+      </div>
+
+
+      <!-- IMAGEM -->
+      <div class="hero-visual">
+
+        <article class="hero-card">
+
+          <div class="hero-slider" aria-label="Fotos da ID Conveniência">
+
+            <img
+              class="active"
+              src="assets/WhatsApp%20Image%202026-08-10%20at%2010.11.43%20%281%29.jpg"
+              alt="Petiscos da ID Conveniência"
+            >
+
+            <img
+              src="assets/WhatsApp%20Image%202026-08-10%20at%2010.11.43%20%283%29.jpg"
+              alt="Tábua de frios"
+            >
+
+            <img
+              src="assets/WhatsApp%20Image%202026-08-10%20at%2010.11.44.jpg"
+              alt="Camarão empanado"
+            >
+
+            <img
+              src="assets/WhatsApp%20Image%202026-08-10%20at%2010.11.43.jpg"
+              alt="Ambiente da ID Conveniência"
+            >
+
+            <div class="hero-slider-dots" aria-hidden="true">
+              <span class="active"></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+          </div>
+
+          <div class="hero-card-content">
+
+            <span class="card-label">
+              ID Conveniência
+            </span>
+
+            <strong>
+              Sabor que você conhece!
+            </strong>
+
+            <p>
+              Qualidade que você merece.
+            </p>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+    </section>
+
+
+    <!-- DESTAQUES -->
+    <section class="highlights">
+
+      <article>
+
+        <i class="fa-solid fa-fire-burner"></i>
+
+        <div>
+
+          <strong>
+            Petiscos caprichados
+          </strong>
+
+          <span>
+            Porções preparadas para você.
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <article>
+
+        <i class="fa-solid fa-bowl-food"></i>
+
+        <div>
+
+          <strong>
+            Para compartilhar
+          </strong>
+
+          <span>
+            Opções para família e amigos.
+          </span>
+
+        </div>
+
+      </article>
+
+
+      <article>
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+        <div>
+
+          <strong>
+            Pedido pelo WhatsApp
+          </strong>
+
+          <span>
+            Escolha, confirme e peça.
+          </span>
+
+        </div>
+
+      </article>
+
+    </section>
+
+
+    <!-- CARDÁPIO -->
+    <section
+      class="section"
+      id="cardapio"
+    >
+
+      <div class="section-heading">
+
+        <div>
+
+          <span class="eyebrow">
+            Nosso cardápio
+          </span>
+
+          <h2>
+            Escolha seu pedido
+          </h2>
+
+        </div>
+
+
+        <p>
+          Selecione seus favoritos, coloque no carrinho
+          e envie seu pedido diretamente pelo WhatsApp.
+        </p>
+
+      </div>
+
+
+      <!-- FILTROS -->
+      <div class="filters">
+
+        <button
+          class="filter active"
+          data-category="todos"
+          type="button"
+        >
+          Todos
+        </button>
+
+
+        <button
+          class="filter"
+          data-category="porcoes"
+          type="button"
+        >
+          Porções
+        </button>
+
+
+        <button
+          class="filter"
+          data-category="petiscos"
+          type="button"
+        >
+          Petiscos
+        </button>
+
+
+        <button
+          class="filter"
+          data-category="bebidas"
+          type="button"
+        >
+          Bebidas
+        </button>
+
+
+        <button
+          class="filter"
+          data-category="sucos"
+          type="button"
+        >
+          Sucos
+        </button>
+
+      </div>
+
+
+      <div
+        class="products-grid"
+        id="productsGrid"
+      ></div>
+
+    </section>
+
+
+    <!-- PETISCOS -->
+    <section
+      class="section section-dark"
+      id="petiscos"
+    >
+
+      <div class="section-heading">
+
+        <div>
+
+          <span class="eyebrow">
+            Experimente
+          </span>
+
+          <h2>
+            Petiscos da casa
+          </h2>
+
+        </div>
+
+        <p>
+          Opções perfeitas para acompanhar seu momento.
+        </p>
+
+      </div>
+
+
+      <div class="gallery-grid">
+
+        <article>
+
+          <img
+            src="assets/WhatsApp%20Image%202026-08-10%20at%2010.11.43%20%283%29.jpg"
+            alt="Tábua de frios da ID Conveniência"
+          >
+
+          <div>
+
+            <strong>
+              Tábua de frios
+            </strong>
+
+            <span>
+              Uma opção especial para compartilhar.
+            </span>
+
+          </div>
+
+        </article>
+
+
+        <article>
+
+          <img
+            src="assets/WhatsApp%20Image%202026-08-10%20at%2010.11.43.jpg"
+            alt="ID Conveniência"
+          >
+
+          <div>
+
+            <strong>
+              ID Conveniência
+            </strong>
+
+            <span>
+              Um lugar para aproveitar.
+            </span>
+
+          </div>
+
+        </article>
+
+
+        <article>
+
+          <img
+            src="assets/WhatsApp%20Image%202026-08-10%20at%2010.11.43%20%282%29.jpg"
+            alt="Cardápio ID Conveniência"
+          >
+
+          <div>
+
+            <strong>
+              Nosso cardápio
+            </strong>
+
+            <span>
+              Confira nossas opções.
+            </span>
+
+          </div>
+
+        </article>
+
+
+        <article>
+
+          <img
+            src="assets/WhatsApp%20Image%202026-08-10%20at%2010.11.43%20%284%29.jpg"
+            alt="Tábua de frios"
+          >
+
+          <div>
+
+            <strong>
+              Tábua de frios
+            </strong>
+
+            <span>
+              Farta, saborosa e feita para compartilhar.
+            </span>
+
+          </div>
+
+        </article>
+
+
+        <article>
+
+          <img
+            src="assets/WhatsApp%20Image%202026-08-10%20at%2010.11.44.jpg"
+            alt="Camarão empanado"
+          >
+
+          <div>
+
+            <strong>
+              Camarão empanado
+            </strong>
+
+            <span>
+              Crocante, sequinho e irresistível.
+            </span>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTATO -->
+    <section
+      class="contact"
+      id="contato"
+    >
+
+      <div class="contact-copy">
+
+        <span class="eyebrow">
+          Faça seu pedido
+        </span>
+
+        <h2>
+          Chame a ID Conveniência no WhatsApp.
+        </h2>
+
+        <p>
+          Escolha seus produtos, monte seu carrinho
+          e envie seu pedido de maneira rápida e fácil.
+        </p>
+
+      </div>
+
+
+      <div class="contact-list">
+
+        <a
+          href="https://wa.me/559898970081874?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido%20na%20ID%20Conveniência."
+          target="_blank"
+        >
+
+          <i class="fa-brands fa-whatsapp"></i>
+
+          <span>
+
+            <strong>
+              WhatsApp
+            </strong>
+
+            <small>
+              (98) 97008-1874
+            </small>
+
+          </span>
+
+        </a>
+
+
+        <a
+          href="https://www.instagram.com/idconveniencia2026/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+
+          <i class="fa-brands fa-instagram"></i>
+
+          <span>
+
+            <strong>
+              Instagram
+            </strong>
+
+            <small>
+              @idconveniencia2026
+            </small>
+
+          </span>
+
+        </a>
+
+
+        <div>
+
+          <i class="fa-solid fa-location-dot"></i>
+
+          <span>
+
+            <strong>
+              Endereço
+            </strong>
+
+            <small>
+              Rua do Norte, Centro,
+              Centro do Guilherme - MA
+            </small>
+
+          </span>
+
+        </div>
+
+
+        <div>
+
+          <i class="fa-solid fa-clock"></i>
+
+          <span>
+
+            <strong>
+              Atendimento
+            </strong>
+
+            <small>
+              Consulte nosso horário de funcionamento.
+            </small>
+
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <div class="map-location">
+
+        <div class="map-location-header">
+
+          <div>
+
+            <span class="eyebrow">
+              Como chegar
+            </span>
+
+            <h3>
+              Encontre a ID Conveniência
+            </h3>
+
+          </div>
+
+          <a
+            href="https://www.bing.com/maps?cp=-2.453792~-46.041656&amp;lvl=18.5&amp;style=h"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-solid fa-diamond-turn-right"></i>
+            Abrir no mapa
+          </a>
+
+        </div>
+
+        <iframe
+          title="Mapa da ID Conveniência na Rua do Norte"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-46.046%2C-2.456%2C-46.037%2C-2.450&amp;layer=mapnik&amp;marker=-2.453792%2C-46.041656"
+          loading="lazy"
+        ></iframe>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- RODAPÉ -->
+  <footer>
+
+    <div class="footer-logo">
+
+      <img
+        src="assets/logo.png"
+        alt="ID Conveniência"
+      >
+
+      <div>
+
+        <strong>ID CONVENIÊNCIA</strong>
+
+        <span>
+          Petiscos • Bebidas • Sucos
+        </span>
+
+      </div>
+
+    </div>
+
+
+    <p>
+      © 2026 ID Conveniência.
+      Todos os direitos reservados.
+    </p>
+
+  </footer>
+
+
+  <!-- FUNDO DO CARRINHO -->
+  <div
+    id="cartOverlay"
+    class="cart-overlay"
+  ></div>
+
+
+  <!-- CARRINHO -->
+  <aside
+    id="cartDrawer"
+    class="cart-drawer"
+    aria-hidden="true"
+  >
+
+    <div class="cart-header">
+
+      <div>
+
+        <span class="eyebrow">
+          Seu pedido
+        </span>
+
+        <h3>
+          Carrinho
+        </h3>
+
+      </div>
+
+
+      <button
+        id="closeCartBtn"
+        type="button"
+      >
+
+        <i class="fa-solid fa-xmark"></i>
+
+      </button>
+
+    </div>
+
+
+    <div
+      id="cartItems"
+      class="cart-items"
+    ></div>
+
+
+    <div class="cart-form">
+
+      <div class="order-types">
+
+        <button
+          class="order-type active"
+          data-type="Entrega"
+          type="button"
+        >
+
+          <i class="fa-solid fa-motorcycle"></i>
+
+          Entrega
+
+        </button>
+
+
+        <button
+          class="order-type"
+          data-type="Retirada"
+          type="button"
+        >
+
+          <i class="fa-solid fa-store"></i>
+
+          Retirada
+
+        </button>
+
+
+        <button
+          class="order-type"
+          data-type="Consumo no local"
+          type="button"
+        >
+
+          <i class="fa-solid fa-utensils"></i>
+
+          Consumo no local
+
+        </button>
+
+      </div>
+
+
+      <label>
+
+        Nome
+
+        <input
+          id="customerName"
+          type="text"
+          placeholder="Digite seu nome"
+        >
+
+      </label>
+
+
+      <label id="addressField">
+
+        Endereço da entrega
+
+        <textarea
+          id="customerAddress"
+          placeholder="Rua, número e referência"
+        ></textarea>
+
+      </label>
+
+
+      <label>
+
+        Forma de pagamento
+
+        <select id="paymentMethod">
+
+          <option value="Pix">
+            Pix
+          </option>
+
+          <option value="Dinheiro">
+            Dinheiro
+          </option>
+
+          <option value="Cartão">
+            Cartão
+          </option>
+
+        </select>
+
+      </label>
+
+
+      <label>
+
+        Observações
+
+        <textarea
+          id="orderNotes"
+          placeholder="Ex.: retirar algum ingrediente..."
+        ></textarea>
+
+      </label>
+
+    </div>
+
+
+    <div class="cart-summary">
+
+      <div>
+
+        <span>
+          Total
+        </span>
+
+        <strong id="cartSubtotal">
+          R$ 0,00
+        </strong>
+
+      </div>
+
+
+      <small id="deliveryFeeText">
+        Taxa de entrega: R$ 2,00
+      </small>
+
+
+      <button
+        id="finishOrderBtn"
+        class="btn btn-whatsapp finish-button"
+        type="button"
+      >
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+        Finalizar pedido
+
+      </button>
+
+    </div>
+
+  </aside>
+
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a
+    class="floating-whatsapp"
+    href="https://wa.me/559898970081874?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido%20na%20ID%20Conveniência."
+    target="_blank"
+    aria-label="WhatsApp"
+  >
+
+    <i class="fa-brands fa-whatsapp"></i>
+
+  </a>
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
