@@ -11,18 +11,18 @@ const DELIVERY_FEE = 2;
 
 const productImages = {
 
-  1: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80",
-  2: "https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80",
-  3: "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=900&q=80",
-  4: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80",
-  5: "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=80",
-  6: "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=900&q=80",
-  7: "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=900&q=80",
-  8: "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=900&q=80",
-  9: "https://images.unsplash.com/photo-1626628577132-f1e88acdd92c?auto=format&fit=crop&w=900&q=80",
-  10: "https://images.unsplash.com/photo-1676159434937-c7b51a52ff5a?auto=format&fit=crop&w=900&q=80",
-  11: "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=900&q=80",
-  12: "https://images.unsplash.com/photo-1629203849746-7357277a421b?auto=format&fit=crop&w=900&q=80"
+  1: "assets/Ch%C3%A3%20de%20Dentro%20Trinchada%20com%20Fritas.png",
+  2: "assets/file-com-fritas.jpg",
+  3: "assets/WhatsApp%20Image%202026-08-10%20at%2010.11.44.jpg",
+  4: "assets/Fraldinha%20com%20Fritas.png",
+  5: "assets/batata-com-queijo.jpg",
+  6: "assets/calabresa.jpg",
+  7: "assets/nuggets.jpg",
+  8: "assets/torresmo.jpg",
+  9: "assets/WhatsApp%20Image%202026-08-10%20at%2010.11.43%20%283%29.jpg",
+  10: "assets/suco.jpg",
+  11: "assets/agua%20mineral.png",
+  12: "assets/refrigerante.jpg"
 
 };
 
@@ -35,12 +35,12 @@ const products = [
 
   {
     id: 1,
-    name: "Chá de Dentro Trinchada com Fritas",
+    name: "Chã de Dentro Trinchada com Fritas",
     price: 42,
     category: "porcoes",
     badge: "Porção",
     description:
-      "Chá de dentro trinchada acompanhada de batata frita."
+      "Chã de dentro trinchada acompanhada de batata frita."
   },
 
   {
@@ -319,7 +319,7 @@ function renderProducts(
           <article class="product-card">
 
             <img
-              class="product-image"
+              class="product-image${product.id >= 10 ? " product-image-contain" : ""}"
               src="${productImages[product.id]}"
               alt="${product.name}"
               loading="lazy"
